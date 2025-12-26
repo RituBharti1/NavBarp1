@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+    color: goldenrod;
+}
+
+.nav{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+.part2{
+    display: flex;
+   gap: 40px;
+}
+h2, h1, h4 {
+    font-size: xx-large;
+    font-style: oblique;
+}
+.part3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
